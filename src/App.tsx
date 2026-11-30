@@ -34,6 +34,11 @@ const projects = [
     blurb:
       "A Chinese almanac that reads the traditional calendar to find auspicious dates for important events.",
   },
+  {
+    name: "Cooking Crumbles",
+    href: "/recipes",
+    blurb: "Simple recipes with minimal ingredients and Gantt charts for timing.",
+  },
 ];
 
 function App() {
